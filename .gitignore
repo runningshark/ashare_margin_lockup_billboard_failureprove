@@ -1,0 +1,4 @@
+r15/data/
+r15/results/
+__pycache__/
+*.pyc

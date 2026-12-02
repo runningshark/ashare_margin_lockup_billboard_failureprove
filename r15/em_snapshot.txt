@@ -1,0 +1,5 @@
+东方财富数据中心快照（下载于 2026-12-02 UTC）：
+lift.jsonl.gz  文件 1 个  行数 31947  解压后内容 SHA-256 79a67f48b2209c4dc74d9d0287cf322b3a0a7f5fdd01d4bd012e8d687f976acc
+lhb.jsonl.gz  文件 1 个  行数 249491  解压后内容 SHA-256 22c6923942bdb97c7eeed2b5a918d355335ef701837a714f64fd743fada6200f
+org.jsonl.gz  文件 1 个  行数 105180  解压后内容 SHA-256 4dbb771165729a72582c26fae500bd6d61e296fbf88cb1689504027fb7cfc0cf
+rzrq/*.jsonl.gz  文件 856 个  行数 1490739  解压后内容 SHA-256 9338452b9eb14d8790e81b16467c4e40e946bdcb2a2bfa54f5ab0bdf653b2290
